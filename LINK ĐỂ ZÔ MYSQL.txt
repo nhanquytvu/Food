@@ -1,0 +1,5 @@
+http://localhost:8081/index.php?route=/database/export&db=QLChiTieuAnUong|
+
+
+TÊN: root
+PASS: root
